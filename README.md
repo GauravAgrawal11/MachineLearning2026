@@ -8,7 +8,7 @@ The semester-long dataset used is the Olist Brazilian E-Commerce Public Dataset.
 
 ## Prepared BY-
   Gaurav Agrawal
-  Linkedin-https://www.linkedin.com/in/gaurav-agrawal-b98c9
+  Linkedin-https://www.linkedin.com/in/gauravagrawal4321
 
 ## Objectives
 
